@@ -12,7 +12,7 @@
     </PropertyGroup>
 
     <PropertyGroup Label="Avalonia">
-      <AvaloniaUseCompiledBindingsByDefault>True</AvaloniaUseCompiledBindingsByDefault>
+      <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
       <AvaloniaXamlIlDebuggerLaunch>false</AvaloniaXamlIlDebuggerLaunch>
       <AvaloniaXamlCreateSourceInfo>True</AvaloniaXamlCreateSourceInfo>
     </PropertyGroup>

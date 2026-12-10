@@ -44,7 +44,7 @@ OmniTTS 是面向 [ClassIsland 2.x](https://github.com/ClassIsland/ClassIsland) 
 - **Base URL**：`https://www.acgnai.top/tts/v1`
 - **API Key**：服务站的 `ah_...` 令牌
 - **模型**：`gsv-v5-turbo`（或 `gsv-v5-dev`，以 `GET /tts/v1/models` 返回的 `id` 为准）
-- **音色**：`角色名#数字ID`，例如 `芙宁娜#1`（数字 ID 可在声音详情页获取）
+- **音色**：`角色名#数字ID`，例如 `芙宁娜#1`（可在声音卡片或详情页的齿轮菜单中点击「复制全名」获取）
 
 插件会以 WAV 格式请求音频；该服务站当前暂不支持 MP3 输出。
 

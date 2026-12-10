@@ -65,7 +65,7 @@ namespace OmniTTS.Plugin.Infrastructures
                     new SpeechGenerationOptions
                     {
                         SpeedRatio = option.Speed,
-                        ResponseFormat = GeneratedSpeechFormat.Mp3
+                        ResponseFormat = GeneratedSpeechFormat.Wav
                     },
                     cancellationToken);
 

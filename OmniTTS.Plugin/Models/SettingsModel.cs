@@ -75,7 +75,7 @@ namespace OmniTTS.Plugin.Models
                     get => _isEnabled;
                     set => this.RaiseAndSetIfChanged(ref _isEnabled, value);
                 }
-                internal string _baseUrl = "https://api.openai.com";
+                internal string _baseUrl = "https://api.openai.com/v1";
                 internal string BaseUrl
                 {
                     get => _baseUrl;

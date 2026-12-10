@@ -30,12 +30,23 @@ OmniTTS 是面向 [ClassIsland 2.x](https://github.com/ClassIsland/ClassIsland) 
 
 | 提供方 | 默认 Base URL | 默认模型 | 默认音色 | 说明 |
 | ------ | ------------- | ------- | ------- | ---- |
-| OpenAI | `https://api.openai.com` | `gpt-4o-mini-tts` | `alloy` | 基于官方 OpenAI .NET SDK，输出 MP3 |
+| OpenAI | `https://api.openai.com/v1` | `gpt-4o-mini-tts` | `alloy` | 基于官方 OpenAI .NET SDK，输出 WAV |
 | Gemini | `https://generativelanguage.googleapis.com` | `gemini-3.1-flash-tts-preview` | `Kore` | 返回 PCM 音频，由插件封装为 WAV 文件 |
 | FishAudio | `https://api.fish.audio` | `s2-pro` | `8ef4a238714b45718ce04243307c57a7` | 44.1 kHz / 128 kbps MP3 |
 | ElevenLabs | `https://api.elevenlabs.io` | `eleven_multilingual_v2` | `JBFqnCBsd6RMkjVDRZzb` | MP3 44100 128 输出 |
 | MiniMax | `https://api.minimax.io` | `speech-2.8-hd` | `English_expressive_narrator` | 32 kHz / 128 kbps MP3 |
 | MiMo（小米） | `https://api.xiaomimimo.com` | `mimo-v2.5-tts` | `mimo_default` | chat-completions 风格的音频接口，暂不支持语速调节 |
+
+### 对接 ACGNAI 服务站
+
+在 OpenAI 提供方中填写：
+
+- **Base URL**：`https://www.acgnai.top/tts/v1`
+- **API Key**：服务站的 `ah_...` 令牌
+- **模型**：`gsv-v5-turbo`（或 `gsv-v5-dev`，以 `GET /tts/v1/models` 返回的 `id` 为准）
+- **音色**：`角色名#数字ID`，例如 `芙宁娜#1`（数字 ID 可在声音详情页获取）
+
+插件会以 WAV 格式请求音频；该服务站当前暂不支持 MP3 输出。
 
 ## 🚀 快速开始
 

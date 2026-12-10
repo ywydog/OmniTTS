@@ -255,7 +255,8 @@ namespace OmniTTS.Plugin.Services
             };
             string optionJson = System.Text.Json.JsonSerializer.Serialize(hash_option);
             string optionHash = Convert.ToHexString(System.Security.Cryptography.MD5.HashData(Encoding.UTF8.GetBytes(optionJson)));
-            return Path.Combine(SettingsService?.PluginConfigFolder ?? "", "Cache", $"{optionHash}.mp3");
+            var extension = option.Provider == Provider.OpenAI ? ".wav" : ".mp3";
+            return Path.Combine(SettingsService?.PluginConfigFolder ?? "", "Cache", $"{optionHash}{extension}");
         }
         private void FormatTtsOption(TtsOption option)
         {

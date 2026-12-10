@@ -4,7 +4,7 @@ internal static class ProviderUrlHelper
 {
     internal static string NormalizeFishAudioBaseUrl(string url) => Normalize(url, "v1/tts", "v1");
 
-    internal static string NormalizeOpenAIBaseUrl(string url) => Normalize(url, "v1/audio/speech", "v1/audio", "v1");
+    internal static string NormalizeOpenAIBaseUrl(string url) => Normalize(url, "v1/audio/speech", "v1/audio");
 
     internal static string NormalizeMiniMaxBaseUrl(string url) => Normalize(url, "v1/t2a_v2", "v1");
 
